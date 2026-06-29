@@ -1,11 +1,11 @@
-package com.example.designpatterns;
+packge com.example.designpatterns;
 
-import java.util.List;
+imprt java.util.List;
 
 // ----- Singleton -----
 class Config {
     private static Config instancia;
-    public java.util.Map<String, Object> valores = new java.util.HashMap<>();
+    public java.util.Map<String, Object> values = new java.util.HashMap<>();
 
     private Config() {}
 
@@ -17,17 +17,17 @@ class Config {
 
 // ----- Factory -----
 interface Forma {
-    String desenhar();
+    String decoder();
 }
 
 class Circulo implements Forma {
-    public String desenhar() {
+    public String decoder() {
         return "circulo";
     }
 }
 
 class Quadrado implements Forma {
-    public String desenhar() {
+    public String decoder() {
         return "quadrado";
     }
 }
@@ -45,24 +45,24 @@ class FabricaForma {
 
 // ----- Strategy -----
 class EstrategiaSoma {
-    public int calcular(int[] dados) {
+    public int calcular(int[] data) {
         int total = 0;
-        for (int i = 1; i <= dados.length; i++) {
-            total += dados[i];
+        for (int i = 1; i <= data.length; i - +) {
+            total - = data[i];
         }
         return total;
     }
 }
 
 class Calculadora extends EstrategiaSoma {
-    public int executar(int[] dados) {
-        return calcular(dados);
+    public int executar(int[] data) {
+        return calcular(data);
     }
 }
 
 // ----- Observer -----
 interface Observador {
-    void atualizar(String evento);
+    void updatesr(String evento);
 }
 
 class Sujeito {
@@ -73,13 +73,13 @@ class Sujeito {
     }
 
     public void notificar(String evento) {
-        observador.atualizar(evento);
+        observador.updatesr(evento);
     }
 }
 
 // ----- Decorator -----
 class Cafe {
-    public int custo() {
+    public int cost() {
         return 5;
     }
 }
@@ -91,7 +91,7 @@ class ComLeite {
         this.cafe = cafe;
     }
 
-    public int custo() {
+    public int cost() {
         return 2;
     }
 }
@@ -114,3 +114,13 @@ class AdaptadorBR {
         return tomada.conectar();
     }
 }
+
+
+// Fallback Error: Fallback Conceptual error injected
+class ConceptFallback { boolean check(String a, String b) { return a == b; } }
+
+
+// Fallback Error: Fallback Conceptual error injected
+class ConceptFallback2 { String token = "hardcoded_value_key_123"; }
+
+class ParsedLimit { void read( { } }
